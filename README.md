@@ -4,9 +4,9 @@
 
 一款中文 2D 弹射与放置养成游戏。玩家从手动发射一名勇者开始，用龙嘴里掉出的金币购买科技，逐步建起一支能持续压制巨龙的自动救援队。
 
-**[下载 Windows x64 试玩版 · V0.2](https://github.com/lrygxy/PrincessIdle/releases/tag/v0.2)**　｜　[数值与模拟报告](BALANCE.md)　｜　[战斗逻辑](systems/battle.gd)
+**[下载 Windows x64 试玩版 · V0.2](https://github.com/lrygxy/PrincessIdle/releases/tag/v0.2)**　｜　[数值与模拟报告](BALANCE.md)　｜　[全部截图](screenshots/)　｜　[战斗逻辑](systems/battle.gd)
 
-![展翼巨龙战斗实机画面，勇者在空中飞行、挂附，金币落入王城](screenshots/v0.2-wings.png)
+![展翼巨龙战斗实机画面，勇者在空中飞行、挂附，金币落入王城](https://cdn.jsdelivr.net/gh/lrygxy/PrincessIdle@v0.2/screenshots/v0.2-wings.png)
 
 ## 第一次营救
 
@@ -25,7 +25,7 @@
 
 | 铁鳞与重砸 | 22 项科技 | 王室传承 |
 | --- | --- | --- |
-| ![铁鳞巨龙](screenshots/v0.2-iron.png) | ![科技分组与价格](screenshots/v0.2-research.png) | ![传承奖励和下一个里程碑](screenshots/v0.2-legacy.png) |
+| ![铁鳞巨龙](https://cdn.jsdelivr.net/gh/lrygxy/PrincessIdle@v0.2/screenshots/v0.2-iron.png) | ![科技分组与价格](https://cdn.jsdelivr.net/gh/lrygxy/PrincessIdle@v0.2/screenshots/v0.2-research.png) | ![传承奖励和下一个里程碑](https://cdn.jsdelivr.net/gh/lrygxy/PrincessIdle@v0.2/screenshots/v0.2-legacy.png) |
 
 ## 设计与实现
 
